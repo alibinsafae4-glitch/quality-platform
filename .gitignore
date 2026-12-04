@@ -2,7 +2,4 @@
 .env.*
 !.env.example
 node_modules/
-data/*.db
-data/*.sqlite
-data/*.sqlite3
-data/model-files/
+data/
